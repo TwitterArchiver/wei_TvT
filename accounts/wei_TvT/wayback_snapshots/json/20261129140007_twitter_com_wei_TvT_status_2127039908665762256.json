@@ -1,0 +1,314 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "13_2126712506898944000"
+      ],
+      "media_source_tweet_id": [
+        "2126712518043160828"
+      ]
+    },
+    "author_id": "1954092890327855104",
+    "conversation_id": "2127039908665762256",
+    "created_at": "2026-11-29T14:00:07.000Z",
+    "display_text_range": [
+      0,
+      136
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-29T15:00:07.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2127039908665762256"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "743791443010019328",
+          "start": 3,
+          "username": "gastonfyp"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/nZhspgMFxZ",
+          "end": 136,
+          "expanded_url": "https://x.com/gastonfyp/status/2126712518043160828/video/1",
+          "media_key": "13_2126712506898944000",
+          "start": 113,
+          "url": "https://t.co/nZhspgMFxZ"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2127039908665762256",
+    "lang": "es",
+    "media_metadata": [
+      {
+        "media_key": "13_2126712506898944000"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 12382
+    },
+    "referenced_tweets": [
+      {
+        "id": "2126712518043160828",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @gastonfyp: cuando estoy hablando de algo que realmente me emociona pero me doy cuenta que me están ignorando https://t.co/nZhspgMFxZ"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 3529,
+        "height": 720,
+        "media_key": "13_2126712506898944000",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2126712506898944000/img/y00dXzRtggbUQ1_Q.jpg",
+        "public_metrics": {
+          "view_count": 237339
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 256000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2126712506898944000/vid/avc1/364x270/ONQ_dnHFwr4LHKLC.mp4"
+          },
+          {
+            "bit_rate": 832000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2126712506898944000/vid/avc1/486x360/3JxUmWs2jo1jXl2f.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2126712506898944000/vid/avc1/974x720/-PxQzXCa3fa-xSn1.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2126712506898944000/pl/19mnCQeZtKRrhZ0p.m3u8"
+          }
+        ],
+        "width": 974
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2126712506898944000"
+          ],
+          "media_source_tweet_id": [
+            "2126712518043160828"
+          ]
+        },
+        "author_id": "1954092890327855104",
+        "conversation_id": "2127039908665762256",
+        "created_at": "2026-11-29T14:00:07.000Z",
+        "display_text_range": [
+          0,
+          136
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-29T15:00:07.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2127039908665762256"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "743791443010019328",
+              "start": 3,
+              "username": "gastonfyp"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/nZhspgMFxZ",
+              "end": 136,
+              "expanded_url": "https://x.com/gastonfyp/status/2126712518043160828/video/1",
+              "media_key": "13_2126712506898944000",
+              "start": 113,
+              "url": "https://t.co/nZhspgMFxZ"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2127039908665762256",
+        "lang": "es",
+        "media_metadata": [
+          {
+            "media_key": "13_2126712506898944000"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 12382
+        },
+        "referenced_tweets": [
+          {
+            "id": "2126712518043160828",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @gastonfyp: cuando estoy hablando de algo que realmente me emociona pero me doy cuenta que me están ignorando https://t.co/nZhspgMFxZ"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2126712506898944000"
+          ]
+        },
+        "author_id": "743791443010019328",
+        "conversation_id": "2126712518043160828",
+        "created_at": "2026-11-28T16:19:11.000Z",
+        "display_text_range": [
+          0,
+          97
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-28T17:19:11.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2126712518043160828"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/nZhspgMFxZ",
+              "end": 121,
+              "expanded_url": "https://x.com/gastonfyp/status/2126712518043160828/video/1",
+              "media_key": "13_2126712506898944000",
+              "start": 98,
+              "url": "https://t.co/nZhspgMFxZ"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126712518043160828",
+        "lang": "es",
+        "media_metadata": [
+          {
+            "media_key": "13_2126712506898944000"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 2142,
+          "impression_count": 501121,
+          "like_count": 59209,
+          "quote_count": 386,
+          "reply_count": 67,
+          "retweet_count": 12382
+        },
+        "reply_settings": "everyone",
+        "text": "cuando estoy hablando de algo que realmente me emociona pero me doy cuenta que me están ignorando https://t.co/nZhspgMFxZ"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-08-09T08:10:49.000Z",
+        "description": "我只是一个普通人",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/vv57083",
+                "end": 23,
+                "expanded_url": "https://ngl.link/vv57083",
+                "start": 0,
+                "url": "https://t.co/qyrjemo6TN"
+              }
+            ]
+          }
+        },
+        "id": "1954092890327855104",
+        "is_identity_verified": false,
+        "location": "无🚪",
+        "most_recent_tweet_id": "2127039908665762256",
+        "name": "全世界最脆弱的账号",
+        "pinned_tweet_id": "2051117100333486353",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1954092890327855104/1772815476",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2126916603862552576/QHjeeDr2_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 421,
+          "following_count": 32,
+          "like_count": 1240,
+          "listed_count": 1,
+          "media_count": 61,
+          "tweet_count": 504
+        },
+        "url": "https://t.co/qyrjemo6TN",
+        "username": "wei_TvT",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2016-06-17T13:04:33.000Z",
+        "description": "17K 🔜",
+        "id": "743791443010019328",
+        "is_identity_verified": false,
+        "location": "Chaco, Argentina",
+        "most_recent_tweet_id": "2126845991072489498",
+        "name": "Gastón🫀",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/743791443010019328/1786061983",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1637906824727781376/RywI3A-4_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 16000,
+          "following_count": 835,
+          "like_count": 13864,
+          "listed_count": 12,
+          "media_count": 204,
+          "tweet_count": 672
+        },
+        "url": "",
+        "username": "gastonfyp",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

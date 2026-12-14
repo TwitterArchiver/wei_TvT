@@ -1,0 +1,228 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1954092890327855104",
+    "conversation_id": "2130330010598940841",
+    "created_at": "2026-12-08T15:53:48.000Z",
+    "display_text_range": [
+      0,
+      28
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-08T16:53:48.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2130330010598940841"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "2103177742544224256",
+          "start": 3,
+          "username": "poroc5c"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2130330010598940841",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 17
+    },
+    "referenced_tweets": [
+      {
+        "id": "2130260595421360544",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @poroc5c: 任何穷人看到五十块钱都会笑出来"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1954092890327855104",
+        "conversation_id": "2130330010598940841",
+        "created_at": "2026-12-08T15:53:48.000Z",
+        "display_text_range": [
+          0,
+          28
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-08T16:53:48.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2130330010598940841"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "2103177742544224256",
+              "start": 3,
+              "username": "poroc5c"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2130330010598940841",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 17
+        },
+        "referenced_tweets": [
+          {
+            "id": "2130260595421360544",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @poroc5c: 任何穷人看到五十块钱都会笑出来"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2103177742544224256",
+        "conversation_id": "2130260595421360544",
+        "created_at": "2026-12-08T11:17:58.000Z",
+        "display_text_range": [
+          0,
+          15
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-08T12:17:58.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2130260595421360544"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2130260595421360544",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 2,
+          "impression_count": 10140,
+          "like_count": 255,
+          "quote_count": 5,
+          "reply_count": 31,
+          "retweet_count": 17
+        },
+        "reply_settings": "everyone",
+        "text": "任何穷人看到五十块钱都会笑出来"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-08-09T08:10:49.000Z",
+        "description": "我只是一个普通人",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/vv57083",
+                "end": 23,
+                "expanded_url": "https://ngl.link/vv57083",
+                "start": 0,
+                "url": "https://t.co/qyrjemo6TN"
+              }
+            ]
+          }
+        },
+        "id": "1954092890327855104",
+        "is_identity_verified": false,
+        "location": "无🚪互fo私",
+        "most_recent_tweet_id": "2130330010598940841",
+        "name": "全世界最脆弱的账号",
+        "pinned_tweet_id": "2051117100333486353",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1954092890327855104/1772815476",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2128145569482985472/JUSmyRHC_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 418,
+          "following_count": 33,
+          "like_count": 1565,
+          "listed_count": 1,
+          "media_count": 75,
+          "tweet_count": 613
+        },
+        "url": "https://t.co/qyrjemo6TN",
+        "username": "wei_TvT",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-09-24T17:41:05.000Z",
+        "description": "防走丢\n@Mainthst6\n发着玩的。",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 14,
+                "start": 4,
+                "username": "Mainthst6"
+              }
+            ]
+          }
+        },
+        "id": "2103177742544224256",
+        "is_identity_verified": false,
+        "location": "兔子窝",
+        "most_recent_tweet_id": "2130305711955706366",
+        "name": "波点兔",
+        "pinned_tweet_id": "2114759843236163936",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2124370134408298496/Pxnt3T1a_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 518,
+          "following_count": 1,
+          "like_count": 1650,
+          "listed_count": 0,
+          "media_count": 127,
+          "tweet_count": 1630
+        },
+        "url": "",
+        "username": "poroc5c",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

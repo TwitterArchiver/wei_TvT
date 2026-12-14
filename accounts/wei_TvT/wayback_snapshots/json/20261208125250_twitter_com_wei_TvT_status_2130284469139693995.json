@@ -1,0 +1,175 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1954092890327855104",
+    "conversation_id": "2130282586220249562",
+    "created_at": "2026-12-08T12:52:50.000Z",
+    "display_text_range": [
+      0,
+      7
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-08T13:52:50.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2130284469139693995"
+    ],
+    "entities": {},
+    "geo": {},
+    "id": "2130284469139693995",
+    "in_reply_to_user_id": "1954092890327855104",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2130282586220249562",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "奖品是我的白袜"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1954092890327855104",
+        "conversation_id": "2130282586220249562",
+        "created_at": "2026-12-08T12:52:50.000Z",
+        "display_text_range": [
+          0,
+          7
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-08T13:52:50.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2130284469139693995"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2130284469139693995",
+        "in_reply_to_user_id": "1954092890327855104",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2130282586220249562",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "奖品是我的白袜"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1954092890327855104",
+        "conversation_id": "2130282586220249562",
+        "created_at": "2026-12-08T12:45:21.000Z",
+        "display_text_range": [
+          0,
+          28
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-08T13:45:21.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2130282586220249562"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2130282586220249562",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 13,
+          "like_count": 2,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "为啥抖音上吃个感冒药都要比谁吃的多，赢了有什么特殊奖励吗"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-08-09T08:10:49.000Z",
+        "description": "我只是一个普通人",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/vv57083",
+                "end": 23,
+                "expanded_url": "https://ngl.link/vv57083",
+                "start": 0,
+                "url": "https://t.co/qyrjemo6TN"
+              }
+            ]
+          }
+        },
+        "id": "1954092890327855104",
+        "is_identity_verified": false,
+        "location": "无🚪互fo私",
+        "most_recent_tweet_id": "2130284469139693995",
+        "name": "全世界最脆弱的账号",
+        "pinned_tweet_id": "2051117100333486353",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1954092890327855104/1772815476",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2128145569482985472/JUSmyRHC_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 417,
+          "following_count": 33,
+          "like_count": 1556,
+          "listed_count": 1,
+          "media_count": 74,
+          "tweet_count": 609
+        },
+        "url": "https://t.co/qyrjemo6TN",
+        "username": "wei_TvT",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

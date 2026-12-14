@@ -1,0 +1,216 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1954092890327855104",
+    "conversation_id": "2111140588557123756",
+    "created_at": "2026-10-16T17:17:39.000Z",
+    "display_text_range": [
+      0,
+      11
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-16T18:17:39.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2111144554221232408"
+    ],
+    "entities": {},
+    "geo": {},
+    "id": "2111144554221232408",
+    "in_reply_to_user_id": "1954092890327855104",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2111140588557123756",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "我一直在哭我的眼睛肿了"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 7568,
+        "height": 1280,
+        "media_key": "13_2111140559771623424",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2111140559771623424/img/YCF6wL5iopfHHIRQ.jpg",
+        "public_metrics": {
+          "view_count": 1
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 632000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2111140559771623424/vid/avc1/320x568/bidgmU7rxWtdZGTo.mp4"
+          },
+          {
+            "bit_rate": 950000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2111140559771623424/vid/avc1/480x852/UOlzcWcNW0rTlExR.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2111140559771623424/vid/avc1/720x1280/ju1dHutM3ettAf39.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2111140559771623424/pl/bezYDgIhm2GQJgOs.m3u8"
+          }
+        ],
+        "width": 720
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1954092890327855104",
+        "conversation_id": "2111140588557123756",
+        "created_at": "2026-10-16T17:17:39.000Z",
+        "display_text_range": [
+          0,
+          11
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-16T18:17:39.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2111144554221232408"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2111144554221232408",
+        "in_reply_to_user_id": "1954092890327855104",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2111140588557123756",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "我一直在哭我的眼睛肿了"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2111140559771623424"
+          ]
+        },
+        "author_id": "1954092890327855104",
+        "conversation_id": "2111140588557123756",
+        "created_at": "2026-10-16T17:01:54.000Z",
+        "display_text_range": [
+          0,
+          5
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-16T18:01:54.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2111140588557123756"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/iZsQxnnvg1",
+              "end": 29,
+              "expanded_url": "https://x.com/wei_TvT/status/2111140588557123756/video/1",
+              "media_key": "13_2111140559771623424",
+              "start": 6,
+              "url": "https://t.co/iZsQxnnvg1"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2111140588557123756",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "13_2111140559771623424"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 10,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "素颜好憔悴 https://t.co/iZsQxnnvg1"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-08-09T08:10:49.000Z",
+        "description": "我想说今天我也特别特别特别想你/互fo同类私信",
+        "id": "1954092890327855104",
+        "is_identity_verified": false,
+        "location": "不聊骚",
+        "most_recent_tweet_id": "2111144554221232408",
+        "name": "全世界最脆弱的账号",
+        "pinned_tweet_id": "2079250143140782475",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1954092890327855104/1772815476",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2110146079995879424/lSB5JZ_y_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 418,
+          "following_count": 26,
+          "like_count": 773,
+          "listed_count": 0,
+          "media_count": 52,
+          "tweet_count": 361
+        },
+        "url": "",
+        "username": "wei_TvT",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

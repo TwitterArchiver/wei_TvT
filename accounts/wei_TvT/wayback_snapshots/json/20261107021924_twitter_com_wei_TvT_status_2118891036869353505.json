@@ -1,0 +1,110 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1954092890327855104",
+    "conversation_id": "2118891036869353505",
+    "created_at": "2026-11-07T02:19:24.000Z",
+    "display_text_range": [
+      0,
+      119
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-07T03:19:24.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2118891036869353505"
+    ],
+    "entities": {},
+    "geo": {},
+    "id": "2118891036869353505",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "我家里面人有时候好不可理喻，我今年19，17岁之前睡觉房间门不能关上，冬天夏天都是开着的状态，18岁之后有了自主权，关着门他们进来永远不敲门，我换衣服也是，早上起来我哥带着亲戚直接进我房间拿东西，我还在床上，恶心死了讨厌死了，锁门就骂我。"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1954092890327855104",
+        "conversation_id": "2118891036869353505",
+        "created_at": "2026-11-07T02:19:24.000Z",
+        "display_text_range": [
+          0,
+          119
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-07T03:19:24.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2118891036869353505"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2118891036869353505",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "我家里面人有时候好不可理喻，我今年19，17岁之前睡觉房间门不能关上，冬天夏天都是开着的状态，18岁之后有了自主权，关着门他们进来永远不敲门，我换衣服也是，早上起来我哥带着亲戚直接进我房间拿东西，我还在床上，恶心死了讨厌死了，锁门就骂我。"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-08-09T08:10:49.000Z",
+        "description": "我想说今天我也特别特别特别想你/互fo同类私信/社恐",
+        "id": "1954092890327855104",
+        "is_identity_verified": false,
+        "location": "不聊骚无🚪",
+        "most_recent_tweet_id": "2118891036869353505",
+        "name": "全世界最脆弱的账号",
+        "pinned_tweet_id": "2116796381906309523",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1954092890327855104/1772815476",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2116528931255828480/t7F50O8f_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 413,
+          "following_count": 28,
+          "like_count": 861,
+          "listed_count": 0,
+          "media_count": 55,
+          "tweet_count": 393
+        },
+        "url": "",
+        "username": "wei_TvT",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

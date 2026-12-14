@@ -1,0 +1,233 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1954092890327855104",
+    "conversation_id": "2130607036991971344",
+    "created_at": "2026-12-09T10:14:37.000Z",
+    "display_text_range": [
+      0,
+      91
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-09T11:14:37.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2130607036991971344"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "2086273735007559680",
+          "start": 3,
+          "username": "lix_udh"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2130607036991971344",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 110
+    },
+    "referenced_tweets": [
+      {
+        "id": "2130360420380836237",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @lix_udh: 飛び降りしたら下にいた人のトラウマになるから迷惑\n家で自殺したら事故物件になるから迷惑\n生きてても迷惑\n何しても迷惑じゃん笑笑笑笑\nどうやって死ねと笑笑笑笑"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1954092890327855104",
+        "conversation_id": "2130607036991971344",
+        "created_at": "2026-12-09T10:14:37.000Z",
+        "display_text_range": [
+          0,
+          91
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-09T11:14:37.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2130607036991971344"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "2086273735007559680",
+              "start": 3,
+              "username": "lix_udh"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2130607036991971344",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 110
+        },
+        "referenced_tweets": [
+          {
+            "id": "2130360420380836237",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @lix_udh: 飛び降りしたら下にいた人のトラウマになるから迷惑\n家で自殺したら事故物件になるから迷惑\n生きてても迷惑\n何しても迷惑じゃん笑笑笑笑\nどうやって死ねと笑笑笑笑"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2086273735007559680",
+        "conversation_id": "2130360420380836237",
+        "created_at": "2026-12-08T17:54:39.000Z",
+        "display_text_range": [
+          0,
+          78
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-08T18:54:39.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2130360420380836237"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2130360420380836237",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 37,
+          "impression_count": 20079,
+          "like_count": 1109,
+          "quote_count": 14,
+          "reply_count": 24,
+          "retweet_count": 110
+        },
+        "reply_settings": "everyone",
+        "text": "飛び降りしたら下にいた人のトラウマになるから迷惑\n家で自殺したら事故物件になるから迷惑\n生きてても迷惑\n何しても迷惑じゃん笑笑笑笑\nどうやって死ねと笑笑笑笑"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-08-09T08:10:49.000Z",
+        "description": "我只是一个普通人",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/vv57083",
+                "end": 23,
+                "expanded_url": "https://ngl.link/vv57083",
+                "start": 0,
+                "url": "https://t.co/qyrjemo6TN"
+              }
+            ]
+          }
+        },
+        "id": "1954092890327855104",
+        "is_identity_verified": false,
+        "location": "无🚪互fo私",
+        "most_recent_tweet_id": "2130607036991971344",
+        "name": "全世界最脆弱的账号",
+        "pinned_tweet_id": "2051117100333486353",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1954092890327855104/1772815476",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2128145569482985472/JUSmyRHC_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 418,
+          "following_count": 33,
+          "like_count": 1576,
+          "listed_count": 1,
+          "media_count": 74,
+          "tweet_count": 617
+        },
+        "url": "https://t.co/qyrjemo6TN",
+        "username": "wei_TvT",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-08-09T02:12:08.000Z",
+        "description": "09┊通信制JK┊病み垢┊ 病み垢さんフォロバ\nフォロー歓迎┊情緒不安定┊ADHD┊躁鬱┊希死念慮\nたまに自己満┊ 下系・出会い厨❌\n大好きな先輩 @O_o_y_x\n\n🗝⟡.· @liu_xlli",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 82,
+                "start": 74,
+                "username": "O_o_y_x"
+              },
+              {
+                "end": 98,
+                "start": 89,
+                "username": "liu_xlli"
+              }
+            ]
+          }
+        },
+        "id": "2086273735007559680",
+        "is_identity_verified": false,
+        "location": "地球",
+        "most_recent_tweet_id": "2130598204597285007",
+        "name": "ｦレ死",
+        "pinned_tweet_id": "2121546046283432072",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2086273735007559680/1795886511",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2127448451055226880/fj30cHoR_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 350,
+          "following_count": 161,
+          "like_count": 7225,
+          "listed_count": 2,
+          "media_count": 31,
+          "tweet_count": 1461
+        },
+        "url": "",
+        "username": "lix_udh",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

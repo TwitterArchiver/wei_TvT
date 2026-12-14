@@ -1,0 +1,215 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1954092890327855104",
+    "conversation_id": "2127284313301651652",
+    "created_at": "2026-11-30T06:11:17.000Z",
+    "display_text_range": [
+      0,
+      58
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-30T07:11:17.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2127284313301651652"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "2124146661660536832",
+          "start": 3,
+          "username": "aiixan6"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2127284313301651652",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 6
+    },
+    "referenced_tweets": [
+      {
+        "id": "2127061708762185914",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @aiixan6: 真的好心酸，明明已经知道自己的心理和身体都很不对劲了，但就是不敢去医院看，怕钱和尿一样流走"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1954092890327855104",
+        "conversation_id": "2127284313301651652",
+        "created_at": "2026-11-30T06:11:17.000Z",
+        "display_text_range": [
+          0,
+          58
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-30T07:11:17.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2127284313301651652"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "2124146661660536832",
+              "start": 3,
+              "username": "aiixan6"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2127284313301651652",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 6
+        },
+        "referenced_tweets": [
+          {
+            "id": "2127061708762185914",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @aiixan6: 真的好心酸，明明已经知道自己的心理和身体都很不对劲了，但就是不敢去医院看，怕钱和尿一样流走"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2124146661660536832",
+        "conversation_id": "2127061708762185914",
+        "created_at": "2026-11-29T15:26:44.000Z",
+        "display_text_range": [
+          0,
+          45
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-29T16:26:44.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2127061708762185914"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2127061708762185914",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 5,
+          "impression_count": 6818,
+          "like_count": 193,
+          "quote_count": 1,
+          "reply_count": 39,
+          "retweet_count": 6
+        },
+        "reply_settings": "everyone",
+        "text": "真的好心酸，明明已经知道自己的心理和身体都很不对劲了，但就是不敢去医院看，怕钱和尿一样流走"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-08-09T08:10:49.000Z",
+        "description": "我只是一个普通人",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/vv57083",
+                "end": 23,
+                "expanded_url": "https://ngl.link/vv57083",
+                "start": 0,
+                "url": "https://t.co/qyrjemo6TN"
+              }
+            ]
+          }
+        },
+        "id": "1954092890327855104",
+        "is_identity_verified": false,
+        "location": "无🚪",
+        "most_recent_tweet_id": "2127284313301651652",
+        "name": "全世界最脆弱的账号",
+        "pinned_tweet_id": "2051117100333486353",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1954092890327855104/1772815476",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2126916603862552576/QHjeeDr2_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 421,
+          "following_count": 32,
+          "like_count": 1271,
+          "listed_count": 1,
+          "media_count": 61,
+          "tweet_count": 511
+        },
+        "url": "https://t.co/qyrjemo6TN",
+        "username": "wei_TvT",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-11-21T14:33:36.000Z",
+        "description": "你在世界的角落发现我了吗",
+        "id": "2124146661660536832",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2127090632674128165",
+        "name": "一个毫无存在感的人呀",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2124146661660536832/1795273528",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2124156847599022080/ZlrOyCWO_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1446,
+          "following_count": 17,
+          "like_count": 86,
+          "listed_count": 1,
+          "media_count": 17,
+          "tweet_count": 177
+        },
+        "url": "",
+        "username": "aiixan6",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,217 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1954092890327855104",
+    "conversation_id": "2125128464806396058",
+    "created_at": "2026-11-24T07:24:43.000Z",
+    "display_text_range": [
+      0,
+      75
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-24T08:24:43.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2125128464806396058"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 18,
+          "id": "1697519368006254592",
+          "start": 3,
+          "username": "HAPPYFOOL15702"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2125128464806396058",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 49
+    },
+    "referenced_tweets": [
+      {
+        "id": "2124913235333968283",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @HAPPYFOOL15702: 特别讨厌被丢在原地的感觉，小时候被一个人丢在收银台，长大后身边的人说走就走，都让我好崩溃…而我只能留在原地等着"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1954092890327855104",
+        "conversation_id": "2125128464806396058",
+        "created_at": "2026-11-24T07:24:43.000Z",
+        "display_text_range": [
+          0,
+          75
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-24T08:24:43.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2125128464806396058"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 18,
+              "id": "1697519368006254592",
+              "start": 3,
+              "username": "HAPPYFOOL15702"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125128464806396058",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 49
+        },
+        "referenced_tweets": [
+          {
+            "id": "2124913235333968283",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @HAPPYFOOL15702: 特别讨厌被丢在原地的感觉，小时候被一个人丢在收银台，长大后身边的人说走就走，都让我好崩溃…而我只能留在原地等着"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1697519368006254592",
+        "conversation_id": "2124913235333968283",
+        "created_at": "2026-11-23T17:09:28.000Z",
+        "display_text_range": [
+          0,
+          55
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-23T18:09:28.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2124913235333968283"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2124913235333968283",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 11,
+          "impression_count": 9136,
+          "like_count": 409,
+          "quote_count": 2,
+          "reply_count": 26,
+          "retweet_count": 49
+        },
+        "reply_settings": "everyone",
+        "text": "特别讨厌被丢在原地的感觉，小时候被一个人丢在收银台，长大后身边的人说走就走，都让我好崩溃…而我只能留在原地等着"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-08-09T08:10:49.000Z",
+        "description": "我只是一个普通人",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/vv57083",
+                "end": 23,
+                "expanded_url": "https://ngl.link/vv57083",
+                "start": 0,
+                "url": "https://t.co/qyrjemo6TN"
+              }
+            ]
+          }
+        },
+        "id": "1954092890327855104",
+        "is_identity_verified": false,
+        "location": "无🚪",
+        "most_recent_tweet_id": "2125128464806396058",
+        "name": "全世界最脆弱的账号",
+        "pinned_tweet_id": "2107471285630747010",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1954092890327855104/1772815476",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2116528931255828480/t7F50O8f_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 424,
+          "following_count": 31,
+          "like_count": 1051,
+          "listed_count": 0,
+          "media_count": 61,
+          "tweet_count": 469
+        },
+        "url": "https://t.co/qyrjemo6TN",
+        "username": "wei_TvT",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-09-01T07:59:22.000Z",
+        "description": "消息来源：本人第一视角小道消息。",
+        "id": "1697519368006254592",
+        "is_identity_verified": false,
+        "location": "楼下",
+        "most_recent_tweet_id": "2125020322202063172",
+        "name": "HAPPYFOOL",
+        "pinned_tweet_id": "2115461215329878220",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1697519368006254592/1792238668",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2111374409755951105/X0QzdVM9_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 5559,
+          "following_count": 5496,
+          "like_count": 34424,
+          "listed_count": 5,
+          "media_count": 90,
+          "tweet_count": 21185
+        },
+        "url": "",
+        "username": "HAPPYFOOL15702",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

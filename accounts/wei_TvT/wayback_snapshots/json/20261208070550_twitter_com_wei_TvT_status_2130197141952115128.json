@@ -1,0 +1,217 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1954092890327855104",
+    "conversation_id": "2130197141952115128",
+    "created_at": "2026-12-08T07:05:50.000Z",
+    "display_text_range": [
+      0,
+      140
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-08T08:05:50.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2130197141952115128"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "1801318444585127936",
+          "start": 3,
+          "username": "Areana_2345"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2130197141952115128",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 332
+    },
+    "referenced_tweets": [
+      {
+        "id": "2130091716674048217",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @Areana_2345: 気軽に自殺出来ない理由\n\n自宅マンション自殺→事故物件なる\n電車飛び降り→遅延に賠償金\n首吊り→事故物件完成\n一酸化炭素中毒→〃＋検知器作動\n他殺してもらう→犯罪者完成\nOD→結局死ねない\n倒れたり、アル中→蘇生される\nその他諸々。\n\n結論→安…"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1954092890327855104",
+        "conversation_id": "2130197141952115128",
+        "created_at": "2026-12-08T07:05:50.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-08T08:05:50.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2130197141952115128"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "1801318444585127936",
+              "start": 3,
+              "username": "Areana_2345"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2130197141952115128",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 332
+        },
+        "referenced_tweets": [
+          {
+            "id": "2130091716674048217",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @Areana_2345: 気軽に自殺出来ない理由\n\n自宅マンション自殺→事故物件なる\n電車飛び降り→遅延に賠償金\n首吊り→事故物件完成\n一酸化炭素中毒→〃＋検知器作動\n他殺してもらう→犯罪者完成\nOD→結局死ねない\n倒れたり、アル中→蘇生される\nその他諸々。\n\n結論→安…"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1801318444585127936",
+        "conversation_id": "2130091716674048217",
+        "created_at": "2026-12-08T00:06:55.000Z",
+        "display_text_range": [
+          0,
+          146
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-08T01:06:55.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2130091716674048217"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2130091716674048217",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 302,
+          "impression_count": 530011,
+          "like_count": 3024,
+          "quote_count": 57,
+          "reply_count": 43,
+          "retweet_count": 332
+        },
+        "reply_settings": "everyone",
+        "text": "気軽に自殺出来ない理由\n\n自宅マンション自殺→事故物件なる\n電車飛び降り→遅延に賠償金\n首吊り→事故物件完成\n一酸化炭素中毒→〃＋検知器作動\n他殺してもらう→犯罪者完成\nOD→結局死ねない\n倒れたり、アル中→蘇生される\nその他諸々。\n\n結論→安楽死導入しろ。死ねれないから。\n苦しい人に助けを"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-08-09T08:10:49.000Z",
+        "description": "我只是一个普通人",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/vv57083",
+                "end": 23,
+                "expanded_url": "https://ngl.link/vv57083",
+                "start": 0,
+                "url": "https://t.co/qyrjemo6TN"
+              }
+            ]
+          }
+        },
+        "id": "1954092890327855104",
+        "is_identity_verified": false,
+        "location": "无🚪互fo私",
+        "most_recent_tweet_id": "2130197141952115128",
+        "name": "全世界最脆弱的账号",
+        "pinned_tweet_id": "2051117100333486353",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1954092890327855104/1772815476",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2128145569482985472/JUSmyRHC_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 418,
+          "following_count": 34,
+          "like_count": 1540,
+          "listed_count": 1,
+          "media_count": 73,
+          "tweet_count": 603
+        },
+        "url": "https://t.co/qyrjemo6TN",
+        "username": "wei_TvT",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-06-13T18:19:30.000Z",
+        "description": "病み垢・ゲーム・絵描き￤♂(中性)￤15⤴︎20⤵︎ ︎￤希死念慮、コミュ障\n自律神経失調症・ADHD・PTSD・不眠症など\n✧———✧ ——— ✧ ———✧\nPCあり🎮\nアイコン自作.ᐟ.ᐟ.ᐟ\nウルフ￤昼夜逆転￤九州",
+        "id": "1801318444585127936",
+        "is_identity_verified": false,
+        "location": "💍🐜",
+        "most_recent_tweet_id": "2130180631200203263",
+        "name": "えあ🪄🎀",
+        "pinned_tweet_id": "2119804882140250388",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1801318444585127936/1795446977",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2124915753485058048/Vue5txSb_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 94,
+          "following_count": 95,
+          "like_count": 2279,
+          "listed_count": 0,
+          "media_count": 24,
+          "tweet_count": 898
+        },
+        "url": "",
+        "username": "Areana_2345",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

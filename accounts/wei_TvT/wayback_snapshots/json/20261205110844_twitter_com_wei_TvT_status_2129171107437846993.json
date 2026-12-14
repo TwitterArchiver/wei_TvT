@@ -1,0 +1,327 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1954092890327855104",
+    "conversation_id": "2129144510605054012",
+    "created_at": "2026-12-05T11:08:44.000Z",
+    "display_text_range": [
+      27,
+      28
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-05T12:08:44.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2129171107437846993"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "1962425480612851712",
+          "start": 0,
+          "username": "yaowubaike"
+        },
+        {
+          "end": 26,
+          "id": "2031216746502533120",
+          "start": 12,
+          "username": "Oyama_Journal"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2129171107437846993",
+    "in_reply_to_user_id": "1962425480612851712",
+    "lang": "qam",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2129144510605054012",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@yaowubaike @Oyama_Journal ？"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1954092890327855104",
+        "conversation_id": "2129144510605054012",
+        "created_at": "2026-12-05T11:08:44.000Z",
+        "display_text_range": [
+          27,
+          28
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-05T12:08:44.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2129171107437846993"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "1962425480612851712",
+              "start": 0,
+              "username": "yaowubaike"
+            },
+            {
+              "end": 26,
+              "id": "2031216746502533120",
+              "start": 12,
+              "username": "Oyama_Journal"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2129171107437846993",
+        "in_reply_to_user_id": "1962425480612851712",
+        "lang": "qam",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2129144510605054012",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@yaowubaike @Oyama_Journal ？"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1962425480612851712",
+        "conversation_id": "2129144510605054012",
+        "created_at": "2026-12-05T09:23:03.000Z",
+        "display_text_range": [
+          0,
+          27
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-05T10:23:03.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2129144510605054012"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2129144510605054012",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 1740,
+          "like_count": 63,
+          "quote_count": 6,
+          "reply_count": 32,
+          "retweet_count": 2
+        },
+        "reply_settings": "everyone",
+        "text": "ciallo∠・ω⌒～我是沐雨酱！现在是赛博沐雨酱了哦"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-08-09T08:10:49.000Z",
+        "description": "我只是一个普通人",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/vv57083",
+                "end": 23,
+                "expanded_url": "https://ngl.link/vv57083",
+                "start": 0,
+                "url": "https://t.co/qyrjemo6TN"
+              }
+            ]
+          }
+        },
+        "id": "1954092890327855104",
+        "is_identity_verified": false,
+        "location": "无🚪互fo私",
+        "most_recent_tweet_id": "2129171107437846993",
+        "name": "全世界最脆弱的账号",
+        "pinned_tweet_id": "2051117100333486353",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1954092890327855104/1772815476",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2128145569482985472/JUSmyRHC_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 420,
+          "following_count": 33,
+          "like_count": 1422,
+          "listed_count": 1,
+          "media_count": 67,
+          "tweet_count": 564
+        },
+        "url": "https://t.co/qyrjemo6TN",
+        "username": "wei_TvT",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-09-01T08:02:36.000Z",
+        "description": "前药物百科 前wiki主 沐雨@drug_artist3（已逝世）\n前wiki主 凌雪@yng014522566684（已逝世）\nwiki主 玄鸮@Manglesuki\n欢迎私信我 同时接受老活 免费药物咨询",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 28,
+                "start": 15,
+                "username": "drug_artist3"
+              },
+              {
+                "end": 59,
+                "start": 43,
+                "username": "yng014522566684"
+              },
+              {
+                "end": 84,
+                "start": 73,
+                "username": "Manglesuki"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "yaowubaike.ca",
+                "end": 23,
+                "expanded_url": "http://yaowubaike.ca",
+                "start": 0,
+                "url": "https://t.co/05EG4MjwrN"
+              }
+            ]
+          }
+        },
+        "id": "1962425480612851712",
+        "is_identity_verified": false,
+        "location": "每个oder的心里",
+        "most_recent_tweet_id": "2129160155023688162",
+        "name": "药物百科Mediwiki",
+        "pinned_tweet_id": "2100444023710441918",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1962425480612851712/1796452564",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2129144091892162561/2bw2GXLk_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 5875,
+          "following_count": 59,
+          "like_count": 999,
+          "listed_count": 9,
+          "media_count": 92,
+          "tweet_count": 689
+        },
+        "url": "https://t.co/05EG4MjwrN",
+        "username": "yaowubaike",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-03-10T03:53:28.000Z",
+        "description": "📚以禁毒、法律教育及损害减少 （harm reduction）为目的，通过非世俗及去道德的理念，追求真实的知识\n与反馈。\n\nTg频道\nhttps://t.co/hA2mF2O8UY\nDc交流群\nhttps://t.co/LUyYiEXLXn\n\n提问箱:https://t.co/Sfk3xJ39gG",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "t.me/OyamaJournal",
+                "end": 90,
+                "expanded_url": "http://t.me/OyamaJournal",
+                "start": 67,
+                "url": "https://t.co/hA2mF2O8UY"
+              },
+              {
+                "display_url": "discord.gg/XmNt8AXCEb",
+                "end": 120,
+                "expanded_url": "http://discord.gg/XmNt8AXCEb",
+                "start": 97,
+                "url": "https://t.co/LUyYiEXLXn"
+              },
+              {
+                "display_url": "ngl.link/oyama_journal",
+                "end": 149,
+                "expanded_url": "https://ngl.link/oyama_journal",
+                "start": 126,
+                "url": "https://t.co/Sfk3xJ39gG"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/oyama_journal",
+                "end": 23,
+                "expanded_url": "https://ngl.link/oyama_journal",
+                "start": 0,
+                "url": "https://t.co/Sfk3xJ2Br8"
+              }
+            ]
+          }
+        },
+        "id": "2031216746502533120",
+        "is_identity_verified": false,
+        "location": "在你心中",
+        "most_recent_tweet_id": "2129162309667053784",
+        "name": "+.Oyama Journal.+",
+        "pinned_tweet_id": "2126488290450972784",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2031216746502533120/1795957147",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2127563337793998848/sJ7ft8Pe_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 5261,
+          "following_count": 7427,
+          "like_count": 1696,
+          "listed_count": 7,
+          "media_count": 70,
+          "tweet_count": 1715
+        },
+        "url": "https://t.co/Sfk3xJ2Br8",
+        "username": "Oyama_Journal",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

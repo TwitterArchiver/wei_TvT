@@ -1,0 +1,160 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2111850510256943104"
+      ]
+    },
+    "author_id": "1954092890327855104",
+    "conversation_id": "2111850523083313660",
+    "created_at": "2026-10-18T16:02:55.000Z",
+    "display_text_range": [
+      0,
+      2
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-18T17:02:55.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2111850523083313660"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/z5Xsom1kfE",
+          "end": 26,
+          "expanded_url": "https://x.com/wei_TvT/status/2111850523083313660/photo/1",
+          "media_key": "3_2111850510256943104",
+          "start": 3,
+          "url": "https://t.co/z5Xsom1kfE"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2111850523083313660",
+    "lang": "ja",
+    "media_metadata": [
+      {
+        "media_key": "3_2111850510256943104"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "拖鞋 https://t.co/z5Xsom1kfE"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1024,
+        "media_key": "3_2111850510256943104",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HU7M2ZqXsAA0Dkd.jpg",
+        "width": 768
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2111850510256943104"
+          ]
+        },
+        "author_id": "1954092890327855104",
+        "conversation_id": "2111850523083313660",
+        "created_at": "2026-10-18T16:02:55.000Z",
+        "display_text_range": [
+          0,
+          2
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-18T17:02:55.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2111850523083313660"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/z5Xsom1kfE",
+              "end": 26,
+              "expanded_url": "https://x.com/wei_TvT/status/2111850523083313660/photo/1",
+              "media_key": "3_2111850510256943104",
+              "start": 3,
+              "url": "https://t.co/z5Xsom1kfE"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2111850523083313660",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2111850510256943104"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "拖鞋 https://t.co/z5Xsom1kfE"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-08-09T08:10:49.000Z",
+        "description": "我想说今天我也特别特别特别想你/互fo同类私信",
+        "id": "1954092890327855104",
+        "is_identity_verified": false,
+        "location": "不聊骚",
+        "most_recent_tweet_id": "2111850523083313660",
+        "name": "全世界最脆弱的账号",
+        "pinned_tweet_id": "2079250143140782475",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1954092890327855104/1772815476",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2110146079995879424/lSB5JZ_y_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 419,
+          "following_count": 26,
+          "like_count": 758,
+          "listed_count": 0,
+          "media_count": 47,
+          "tweet_count": 341
+        },
+        "url": "",
+        "username": "wei_TvT",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,234 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1954092890327855104",
+    "conversation_id": "2124697908138381655",
+    "created_at": "2026-11-23T07:33:07.000Z",
+    "display_text_range": [
+      13,
+      28
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-23T08:33:07.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2124768188281819186"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "1799008147035820032",
+          "start": 0,
+          "username": "mingyue0119"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2124768188281819186",
+    "in_reply_to_user_id": "1799008147035820032",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2124760719170457631",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@mingyue0119 孩子你是不是想开那个普瑞巴林啊"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1954092890327855104",
+        "conversation_id": "2124697908138381655",
+        "created_at": "2026-11-23T07:33:07.000Z",
+        "display_text_range": [
+          13,
+          28
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-23T08:33:07.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2124768188281819186"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "1799008147035820032",
+              "start": 0,
+              "username": "mingyue0119"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124768188281819186",
+        "in_reply_to_user_id": "1799008147035820032",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2124760719170457631",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@mingyue0119 孩子你是不是想开那个普瑞巴林啊"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1799008147035820032",
+        "conversation_id": "2124697908138381655",
+        "created_at": "2026-11-23T07:03:26.000Z",
+        "display_text_range": [
+          9,
+          16
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-23T08:03:26.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2124760719170457631"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 8,
+              "id": "1954092890327855104",
+              "start": 0,
+              "username": "wei_TvT"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124760719170457631",
+        "in_reply_to_user_id": "1954092890327855104",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 3,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2124697908138381655",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@wei_TvT 医生 我神经痛"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-08-09T08:10:49.000Z",
+        "description": "我只是一个普通人",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/vv57083",
+                "end": 23,
+                "expanded_url": "https://ngl.link/vv57083",
+                "start": 0,
+                "url": "https://t.co/qyrjemo6TN"
+              }
+            ]
+          }
+        },
+        "id": "1954092890327855104",
+        "is_identity_verified": false,
+        "location": "无🚪",
+        "most_recent_tweet_id": "2124768188281819186",
+        "name": "全世界最脆弱的账号",
+        "pinned_tweet_id": "2107471285630747010",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1954092890327855104/1772815476",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2116528931255828480/t7F50O8f_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 424,
+          "following_count": 31,
+          "like_count": 1013,
+          "listed_count": 0,
+          "media_count": 57,
+          "tweet_count": 452
+        },
+        "url": "https://t.co/qyrjemo6TN",
+        "username": "wei_TvT",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-06-07T09:19:09.000Z",
+        "description": "ed/sd 双相/偶尔o点 /穿孔 /偶尔割 🩸低素质负能量人群 🚪52  纯绿陪聊 \n最爱的宝宝是物语酱 我要和物语酱一直在一起",
+        "id": "1799008147035820032",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2124760719170457631",
+        "name": "明月应如是",
+        "pinned_tweet_id": "2119716488680759550",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1799008147035820032/1729436670",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2121240061568221184/al8Em0hk_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 265,
+          "following_count": 224,
+          "like_count": 595,
+          "listed_count": 0,
+          "media_count": 22,
+          "tweet_count": 470
+        },
+        "url": "",
+        "username": "mingyue0119",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,217 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1954092890327855104",
+    "conversation_id": "2126182355409019040",
+    "created_at": "2026-11-27T05:12:30.000Z",
+    "display_text_range": [
+      0,
+      116
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-27T06:12:30.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2126182355409019040"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 16,
+          "id": "88334196",
+          "start": 3,
+          "username": "biencatalino"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2126182355409019040",
+    "lang": "es",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 2203
+    },
+    "referenced_tweets": [
+      {
+        "id": "2126065783537352974",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @biencatalino: A ustedes solo les gusta el suicida que ya está muerto, cuando está vivo y deprimido les fastidia."
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1954092890327855104",
+        "conversation_id": "2126182355409019040",
+        "created_at": "2026-11-27T05:12:30.000Z",
+        "display_text_range": [
+          0,
+          116
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-27T06:12:30.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2126182355409019040"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "88334196",
+              "start": 3,
+              "username": "biencatalino"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126182355409019040",
+        "lang": "es",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 2203
+        },
+        "referenced_tweets": [
+          {
+            "id": "2126065783537352974",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @biencatalino: A ustedes solo les gusta el suicida que ya está muerto, cuando está vivo y deprimido les fastidia."
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "88334196",
+        "conversation_id": "2126065783537352974",
+        "created_at": "2026-11-26T21:29:17.000Z",
+        "display_text_range": [
+          0,
+          98
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-26T22:29:17.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2126065783537352974"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2126065783537352974",
+        "lang": "es",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 566,
+          "impression_count": 211191,
+          "like_count": 14259,
+          "quote_count": 78,
+          "reply_count": 43,
+          "retweet_count": 2203
+        },
+        "reply_settings": "everyone",
+        "text": "A ustedes solo les gusta el suicida que ya está muerto, cuando está vivo y deprimido les fastidia."
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-08-09T08:10:49.000Z",
+        "description": "我只是一个普通人",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/vv57083",
+                "end": 23,
+                "expanded_url": "https://ngl.link/vv57083",
+                "start": 0,
+                "url": "https://t.co/qyrjemo6TN"
+              }
+            ]
+          }
+        },
+        "id": "1954092890327855104",
+        "is_identity_verified": false,
+        "location": "无🚪",
+        "most_recent_tweet_id": "2126182355409019040",
+        "name": "全世界最脆弱的账号",
+        "pinned_tweet_id": "2051117100333486353",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1954092890327855104/1772815476",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2116528931255828480/t7F50O8f_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 423,
+          "following_count": 31,
+          "like_count": 1152,
+          "listed_count": 1,
+          "media_count": 60,
+          "tweet_count": 491
+        },
+        "url": "https://t.co/qyrjemo6TN",
+        "username": "wei_TvT",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2009-11-08T02:53:30.000Z",
+        "description": "Boxeador de profesión y bacán de fracasos.",
+        "id": "88334196",
+        "is_identity_verified": false,
+        "location": "Cartagena Premiumn't",
+        "most_recent_tweet_id": "2126093457902985669",
+        "name": "El Flecha",
+        "pinned_tweet_id": "2015243186130543058",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/88334196/1386832020",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1951302675930251265/Bc343mtf_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2256,
+          "following_count": 359,
+          "like_count": 124081,
+          "listed_count": 14,
+          "media_count": 8404,
+          "tweet_count": 104454
+        },
+        "url": "",
+        "username": "biencatalino",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

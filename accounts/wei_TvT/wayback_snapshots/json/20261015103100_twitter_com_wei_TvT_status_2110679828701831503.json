@@ -1,0 +1,204 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1954092890327855104",
+    "conversation_id": "2110679828701831503",
+    "created_at": "2026-10-15T10:31:00.000Z",
+    "display_text_range": [
+      0,
+      80
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-15T11:31:00.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2110679828701831503"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "1697572718361874432",
+          "start": 3,
+          "username": "moa_09_01"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2110679828701831503",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 116
+    },
+    "referenced_tweets": [
+      {
+        "id": "2110385172160102513",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @moa_09_01: ちなみにリスカは新しく始めるなら絶対しない方がいいです\n浅くしか切ってこなかった私でも跡残ってる\n絶対始めないでください\n後悔する"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1954092890327855104",
+        "conversation_id": "2110679828701831503",
+        "created_at": "2026-10-15T10:31:00.000Z",
+        "display_text_range": [
+          0,
+          80
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-15T11:31:00.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2110679828701831503"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "1697572718361874432",
+              "start": 3,
+              "username": "moa_09_01"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2110679828701831503",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 116
+        },
+        "referenced_tweets": [
+          {
+            "id": "2110385172160102513",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @moa_09_01: ちなみにリスカは新しく始めるなら絶対しない方がいいです\n浅くしか切ってこなかった私でも跡残ってる\n絶対始めないでください\n後悔する"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1697572718361874432",
+        "conversation_id": "2110385172160102513",
+        "created_at": "2026-10-14T15:00:08.000Z",
+        "display_text_range": [
+          0,
+          65
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-14T16:00:08.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2110385172160102513"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2110385172160102513",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 58,
+          "impression_count": 34688,
+          "like_count": 1687,
+          "quote_count": 43,
+          "reply_count": 6,
+          "retweet_count": 116
+        },
+        "reply_settings": "everyone",
+        "text": "ちなみにリスカは新しく始めるなら絶対しない方がいいです\n浅くしか切ってこなかった私でも跡残ってる\n絶対始めないでください\n後悔する"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-08-09T08:10:49.000Z",
+        "description": "我想说今天我也特别特别特别想你/互fo同类私信",
+        "id": "1954092890327855104",
+        "is_identity_verified": false,
+        "location": "不聊黄不发黄",
+        "most_recent_tweet_id": "2110679828701831503",
+        "name": "全世界最脆弱的账号",
+        "pinned_tweet_id": "2079250143140782475",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1954092890327855104/1772815476",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2110146079995879424/lSB5JZ_y_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 419,
+          "following_count": 26,
+          "like_count": 766,
+          "listed_count": 0,
+          "media_count": 50,
+          "tweet_count": 356
+        },
+        "url": "",
+        "username": "wei_TvT",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-09-01T11:31:02.000Z",
+        "description": "病み垢/ljk/女/自発苦手なんで、どんどん絡みにきてください！！ \n※タメ口です！！",
+        "id": "1697572718361874432",
+        "is_identity_verified": false,
+        "location": "リア友とｴﾛ垢はまわれみぎ",
+        "most_recent_tweet_id": "2110679334646317157",
+        "name": "萌愛ㄘｬ",
+        "pinned_tweet_id": "1789549758434177166",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1697572718361874432/1703868094",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1697574283730706432/79i74t3__normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 396,
+          "following_count": 346,
+          "like_count": 6508,
+          "listed_count": 4,
+          "media_count": 11,
+          "tweet_count": 3359
+        },
+        "url": "",
+        "username": "moa_09_01",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

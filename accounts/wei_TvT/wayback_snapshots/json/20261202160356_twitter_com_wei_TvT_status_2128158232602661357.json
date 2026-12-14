@@ -1,0 +1,315 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2128158223119372288"
+      ]
+    },
+    "author_id": "1954092890327855104",
+    "conversation_id": "2128158232602661357",
+    "created_at": "2026-12-02T16:03:56.000Z",
+    "display_text_range": [
+      0,
+      4
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-02T17:03:56.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2128158232602661357"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/ZkXgXmaBER",
+          "end": 28,
+          "expanded_url": "https://x.com/wei_TvT/status/2128158232602661357/photo/1",
+          "media_key": "3_2128158223119372288",
+          "start": 5,
+          "url": "https://t.co/ZkXgXmaBER"
+        },
+        {
+          "display_url": "x.com/redting5/statu…",
+          "end": 52,
+          "expanded_url": "https://twitter.com/redting5/status/2127960384174793113",
+          "start": 29,
+          "url": "https://t.co/j4cuMc4EEG"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2128158232602661357",
+    "lang": "ja",
+    "media_metadata": [
+      {
+        "media_key": "3_2128158223119372288"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2127960384174793113",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "我完蛋了 https://t.co/ZkXgXmaBER https://t.co/j4cuMc4EEG"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1024,
+        "media_key": "3_2128158223119372288",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYi8oOLbUAA7gXX.jpg",
+        "width": 768
+      },
+      {
+        "height": 1024,
+        "media_key": "3_2127960369381425152",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYgIrnkWwAAcS9F.jpg",
+        "width": 768
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2128158223119372288"
+          ]
+        },
+        "author_id": "1954092890327855104",
+        "conversation_id": "2128158232602661357",
+        "created_at": "2026-12-02T16:03:56.000Z",
+        "display_text_range": [
+          0,
+          4
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-02T17:03:56.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2128158232602661357"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/ZkXgXmaBER",
+              "end": 28,
+              "expanded_url": "https://x.com/wei_TvT/status/2128158232602661357/photo/1",
+              "media_key": "3_2128158223119372288",
+              "start": 5,
+              "url": "https://t.co/ZkXgXmaBER"
+            },
+            {
+              "display_url": "x.com/redting5/statu…",
+              "end": 52,
+              "expanded_url": "https://twitter.com/redting5/status/2127960384174793113",
+              "start": 29,
+              "url": "https://t.co/j4cuMc4EEG"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2128158232602661357",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2128158223119372288"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2127960384174793113",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "我完蛋了 https://t.co/ZkXgXmaBER https://t.co/j4cuMc4EEG"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2127960369381425152"
+          ]
+        },
+        "author_id": "1640016063478857729",
+        "conversation_id": "2127960384174793113",
+        "created_at": "2026-12-02T02:57:45.000Z",
+        "display_text_range": [
+          0,
+          6
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-02T03:57:45.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2127960384174793113"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/8HaZVjugca",
+              "end": 30,
+              "expanded_url": "https://x.com/RedTing5/status/2127960384174793113/photo/1",
+              "media_key": "3_2127960369381425152",
+              "start": 7,
+              "url": "https://t.co/8HaZVjugca"
+            },
+            {
+              "display_url": "x.com/vowviodpc/stat…",
+              "end": 54,
+              "expanded_url": "https://twitter.com/vowviodpc/status/2127933490369081344",
+              "start": 31,
+              "url": "https://t.co/A7Xj1jDbBW"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2127960384174793113",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2127960369381425152"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 431,
+          "like_count": 5,
+          "quote_count": 2,
+          "reply_count": 2,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2127933490369081344",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "可惜了差一点 https://t.co/8HaZVjugca https://t.co/A7Xj1jDbBW"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-08-09T08:10:49.000Z",
+        "description": "我只是一个普通人",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/vv57083",
+                "end": 23,
+                "expanded_url": "https://ngl.link/vv57083",
+                "start": 0,
+                "url": "https://t.co/qyrjemo6TN"
+              }
+            ]
+          }
+        },
+        "id": "1954092890327855104",
+        "is_identity_verified": false,
+        "location": "无🚪",
+        "most_recent_tweet_id": "2128158232602661357",
+        "name": "全世界最脆弱的账号",
+        "pinned_tweet_id": "2051117100333486353",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1954092890327855104/1772815476",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2128145569482985472/JUSmyRHC_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 420,
+          "following_count": 32,
+          "like_count": 1329,
+          "listed_count": 1,
+          "media_count": 64,
+          "tweet_count": 521
+        },
+        "url": "https://t.co/qyrjemo6TN",
+        "username": "wei_TvT",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-03-26T15:41:26.000Z",
+        "description": "2008.01.05/重度抑郁/恐怖性焦虑/中度精神问题/严重人际关系问题/不会社交/可以互关呀/低精力/我爱你们\n想能认识更多和我一样的人\n🚪20可以加我QQ\n防走丢@RedMesh5",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 93,
+                "start": 84,
+                "username": "RedMesh5"
+              }
+            ]
+          }
+        },
+        "id": "1640016063478857729",
+        "is_identity_verified": false,
+        "location": "互联网角落",
+        "most_recent_tweet_id": "2128147967274283433",
+        "name": "Red Ting",
+        "pinned_tweet_id": "2113984513428578434",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1640016063478857729/1792847547",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2113981081703628801/1WIS_9Uf_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 210,
+          "following_count": 505,
+          "like_count": 5747,
+          "listed_count": 0,
+          "media_count": 95,
+          "tweet_count": 2297
+        },
+        "url": "",
+        "username": "RedTing5",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

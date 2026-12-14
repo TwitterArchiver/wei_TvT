@@ -1,0 +1,215 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1954092890327855104",
+    "conversation_id": "2125131403604172853",
+    "created_at": "2026-11-24T07:36:24.000Z",
+    "display_text_range": [
+      0,
+      125
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-24T08:36:24.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2125131403604172853"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 16,
+          "id": "1983211058354630658",
+          "start": 3,
+          "username": "Kyungsooyuuu"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2125131403604172853",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 20
+    },
+    "referenced_tweets": [
+      {
+        "id": "2125067316430028941",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @Kyungsooyuuu: 自从爱上在推特一个人自言自语碎碎念 朋友圈也发的少了 脆的频率也降低了 现在两眼一睁就是刷推特 舒服 而且我现在每天发100条也没人会屏蔽我了 不然我好像真的把所有人的朋友圈都搞得像我的备忘录垃圾场一样  爽哉爽哉"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1954092890327855104",
+        "conversation_id": "2125131403604172853",
+        "created_at": "2026-11-24T07:36:24.000Z",
+        "display_text_range": [
+          0,
+          125
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-24T08:36:24.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2125131403604172853"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "1983211058354630658",
+              "start": 3,
+              "username": "Kyungsooyuuu"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125131403604172853",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 20
+        },
+        "referenced_tweets": [
+          {
+            "id": "2125067316430028941",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @Kyungsooyuuu: 自从爱上在推特一个人自言自语碎碎念 朋友圈也发的少了 脆的频率也降低了 现在两眼一睁就是刷推特 舒服 而且我现在每天发100条也没人会屏蔽我了 不然我好像真的把所有人的朋友圈都搞得像我的备忘录垃圾场一样  爽哉爽哉"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1983211058354630658",
+        "conversation_id": "2125067316430028941",
+        "created_at": "2026-11-24T03:21:44.000Z",
+        "display_text_range": [
+          0,
+          107
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-24T04:21:44.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2125067316430028941"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2125067316430028941",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 2,
+          "impression_count": 6180,
+          "like_count": 244,
+          "quote_count": 14,
+          "reply_count": 14,
+          "retweet_count": 20
+        },
+        "reply_settings": "everyone",
+        "text": "自从爱上在推特一个人自言自语碎碎念 朋友圈也发的少了 脆的频率也降低了 现在两眼一睁就是刷推特 舒服 而且我现在每天发100条也没人会屏蔽我了 不然我好像真的把所有人的朋友圈都搞得像我的备忘录垃圾场一样  爽哉爽哉"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-08-09T08:10:49.000Z",
+        "description": "我只是一个普通人",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/vv57083",
+                "end": 23,
+                "expanded_url": "https://ngl.link/vv57083",
+                "start": 0,
+                "url": "https://t.co/qyrjemo6TN"
+              }
+            ]
+          }
+        },
+        "id": "1954092890327855104",
+        "is_identity_verified": false,
+        "location": "无🚪",
+        "most_recent_tweet_id": "2125131403604172853",
+        "name": "全世界最脆弱的账号",
+        "pinned_tweet_id": "2107471285630747010",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1954092890327855104/1772815476",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2116528931255828480/t7F50O8f_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 424,
+          "following_count": 31,
+          "like_count": 1062,
+          "listed_count": 0,
+          "media_count": 61,
+          "tweet_count": 473
+        },
+        "url": "https://t.co/qyrjemo6TN",
+        "username": "wei_TvT",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-10-28T16:35:47.000Z",
+        "description": "",
+        "id": "1983211058354630658",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2125125545851752684",
+        "name": "wan5_u",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1983211058354630658/1794967542",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2122873806620643329/2W8gtvMc_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3,
+          "following_count": 42,
+          "like_count": 3004,
+          "listed_count": 0,
+          "media_count": 20,
+          "tweet_count": 784
+        },
+        "url": "",
+        "username": "Kyungsooyuuu",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

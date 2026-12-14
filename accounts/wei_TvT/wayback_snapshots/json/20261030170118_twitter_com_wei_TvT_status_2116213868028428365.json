@@ -1,0 +1,217 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1954092890327855104",
+    "conversation_id": "2116182277697003627",
+    "created_at": "2026-10-30T17:01:18.000Z",
+    "display_text_range": [
+      10,
+      12
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-30T18:01:18.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2116213868028428365"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 9,
+          "id": "1640016063478857729",
+          "start": 0,
+          "username": "RedTing5"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2116213868028428365",
+    "in_reply_to_user_id": "1640016063478857729",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2116182277697003627",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@RedTing5 晚安"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1954092890327855104",
+        "conversation_id": "2116182277697003627",
+        "created_at": "2026-10-30T17:01:18.000Z",
+        "display_text_range": [
+          10,
+          12
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-30T18:01:18.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2116213868028428365"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "1640016063478857729",
+              "start": 0,
+              "username": "RedTing5"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2116213868028428365",
+        "in_reply_to_user_id": "1640016063478857729",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2116182277697003627",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@RedTing5 晚安"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1640016063478857729",
+        "conversation_id": "2116182277697003627",
+        "created_at": "2026-10-30T14:55:46.000Z",
+        "display_text_range": [
+          0,
+          13
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-30T15:55:46.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2116182277697003627"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2116182277697003627",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 95,
+          "like_count": 2,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "舒服多了，晚安各位，爱你们"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-08-09T08:10:49.000Z",
+        "description": "我想说今天我也特别特别特别想你/互fo同类私信",
+        "id": "1954092890327855104",
+        "is_identity_verified": false,
+        "location": "不聊骚",
+        "most_recent_tweet_id": "2116213868028428365",
+        "name": "全世界最脆弱的账号",
+        "pinned_tweet_id": "2079250143140782475",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1954092890327855104/1772815476",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2110146079995879424/lSB5JZ_y_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 415,
+          "following_count": 29,
+          "like_count": 811,
+          "listed_count": 0,
+          "media_count": 52,
+          "tweet_count": 364
+        },
+        "url": "",
+        "username": "wei_TvT",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-03-26T15:41:26.000Z",
+        "description": "2008.01.05/恐怖性焦虑障碍/不会社交/可以互关呀/低精力/我爱你们\n想能认识更多和我一样的人\n🚪20可以加我QQ\n防走丢@RedMesh5",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 74,
+                "start": 65,
+                "username": "RedMesh5"
+              }
+            ]
+          }
+        },
+        "id": "1640016063478857729",
+        "is_identity_verified": false,
+        "location": "互联网角落",
+        "most_recent_tweet_id": "2116182503761543239",
+        "name": "Red Ting",
+        "pinned_tweet_id": "2113984513428578434",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1640016063478857729/1792847547",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2113981081703628801/1WIS_9Uf_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 75,
+          "following_count": 409,
+          "like_count": 3386,
+          "listed_count": 0,
+          "media_count": 46,
+          "tweet_count": 1277
+        },
+        "url": "",
+        "username": "RedTing5",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

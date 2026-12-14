@@ -1,0 +1,233 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1954092890327855104",
+    "conversation_id": "2124360863083900993",
+    "created_at": "2026-11-22T05:44:22.000Z",
+    "display_text_range": [
+      8,
+      70
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-22T06:44:22.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2124378432612221049"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 7,
+          "id": "2108105904940093440",
+          "start": 0,
+          "username": "8woem6"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2124378432612221049",
+    "in_reply_to_user_id": "2108105904940093440",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2124373563260145959",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@8woem6 我的母亲认为我没有病，每一次自杀未遂都会打骂我，在家养病也是不可能的，甚至看病拿药都要我求他们的，没有办法，我的生活已经毁了"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1954092890327855104",
+        "conversation_id": "2124360863083900993",
+        "created_at": "2026-11-22T05:44:22.000Z",
+        "display_text_range": [
+          8,
+          70
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-22T06:44:22.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2124378432612221049"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 7,
+              "id": "2108105904940093440",
+              "start": 0,
+              "username": "8woem6"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124378432612221049",
+        "in_reply_to_user_id": "2108105904940093440",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2124373563260145959",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@8woem6 我的母亲认为我没有病，每一次自杀未遂都会打骂我，在家养病也是不可能的，甚至看病拿药都要我求他们的，没有办法，我的生活已经毁了"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2108105904940093440",
+        "conversation_id": "2124360863083900993",
+        "created_at": "2026-11-22T05:25:01.000Z",
+        "display_text_range": [
+          9,
+          116
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-22T06:25:01.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2124373563260145959"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 8,
+              "id": "1954092890327855104",
+              "start": 0,
+              "username": "wei_TvT"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124373563260145959",
+        "in_reply_to_user_id": "1954092890327855104",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 6,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2124360863083900993",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@wei_TvT 不是，都双相了不在家养病，你父母还要给你送学校啊，我有个朋友就有双相，我可太清楚这个病了，而且说实在的我真想不明白你父母的想法，这种封闭式学校，有很大概率非常压抑，根本就不适合病人，脆弱账号姐（哥）不要去会很不好的"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-08-09T08:10:49.000Z",
+        "description": "我只是一个普通人",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/vv57083",
+                "end": 23,
+                "expanded_url": "https://ngl.link/vv57083",
+                "start": 0,
+                "url": "https://t.co/qyrjemo6TN"
+              }
+            ]
+          }
+        },
+        "id": "1954092890327855104",
+        "is_identity_verified": false,
+        "location": "无🚪",
+        "most_recent_tweet_id": "2124378432612221049",
+        "name": "全世界最脆弱的账号",
+        "pinned_tweet_id": "2107471285630747010",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1954092890327855104/1772815476",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2116528931255828480/t7F50O8f_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 423,
+          "following_count": 30,
+          "like_count": 955,
+          "listed_count": 0,
+          "media_count": 55,
+          "tweet_count": 436
+        },
+        "url": "https://t.co/qyrjemo6TN",
+        "username": "wei_TvT",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-10-08T08:07:06.000Z",
+        "description": "大概是一个有很多莫名其妙的好奇心的人吧",
+        "id": "2108105904940093440",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2124378305705165147",
+        "name": "不想上班..好讨厌",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2124246016149069824/0acOMhhi_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1,
+          "following_count": 1,
+          "like_count": 4,
+          "listed_count": 0,
+          "media_count": 1,
+          "tweet_count": 24
+        },
+        "url": "",
+        "username": "8woem6",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

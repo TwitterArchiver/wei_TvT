@@ -1,0 +1,255 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1954092890327855104",
+    "conversation_id": "2128529743792464010",
+    "created_at": "2026-12-04T14:06:10.000Z",
+    "display_text_range": [
+      15,
+      37
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-04T15:06:10.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2128853370828132550"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "1675344529099194368",
+          "start": 0,
+          "username": "channel497169"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2128853370828132550",
+    "in_reply_to_user_id": "1675344529099194368",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2128529743792464010",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@channel497169 加巴怎么这么贵了，我记得之前10盒才20多😭"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1115,
+        "media_key": "3_2128529735022239744",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYoOhD3bYAA8vAg.jpg",
+        "width": 1170
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1954092890327855104",
+        "conversation_id": "2128529743792464010",
+        "created_at": "2026-12-04T14:06:10.000Z",
+        "display_text_range": [
+          15,
+          37
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-04T15:06:10.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2128853370828132550"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "1675344529099194368",
+              "start": 0,
+              "username": "channel497169"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2128853370828132550",
+        "in_reply_to_user_id": "1675344529099194368",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2128529743792464010",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@channel497169 加巴怎么这么贵了，我记得之前10盒才20多😭"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2128529735022239744"
+          ]
+        },
+        "author_id": "1675344529099194368",
+        "conversation_id": "2128529743792464010",
+        "created_at": "2026-12-03T16:40:11.000Z",
+        "display_text_range": [
+          0,
+          37
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-03T17:40:11.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2128529743792464010"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 37,
+              "start": 34,
+              "tag": "od"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/h7aevvq16R",
+              "end": 61,
+              "expanded_url": "https://x.com/channel497169/status/2128529743792464010/photo/1",
+              "media_key": "3_2128529735022239744",
+              "start": 38,
+              "url": "https://t.co/h7aevvq16R"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2128529743792464010",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2128529735022239744"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 69,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "pr妻子回家吧我磕这玩意每次都窜还得大剂量吃才有药效  我他妈崩溃\n#od https://t.co/h7aevvq16R"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-08-09T08:10:49.000Z",
+        "description": "我只是一个普通人",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/vv57083",
+                "end": 23,
+                "expanded_url": "https://ngl.link/vv57083",
+                "start": 0,
+                "url": "https://t.co/qyrjemo6TN"
+              }
+            ]
+          }
+        },
+        "id": "1954092890327855104",
+        "is_identity_verified": false,
+        "location": "无🚪互fo私",
+        "most_recent_tweet_id": "2128853370828132550",
+        "name": "全世界最脆弱的账号",
+        "pinned_tweet_id": "2051117100333486353",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1954092890327855104/1772815476",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2128145569482985472/JUSmyRHC_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 420,
+          "following_count": 33,
+          "like_count": 1401,
+          "listed_count": 1,
+          "media_count": 65,
+          "tweet_count": 556
+        },
+        "url": "https://t.co/qyrjemo6TN",
+        "username": "wei_TvT",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-07-02T03:24:06.000Z",
+        "description": "🇨🇳/im AERK49 AKA CHANNEL49",
+        "id": "1675344529099194368",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2128585572826689614",
+        "name": "CHANNEL49",
+        "pinned_tweet_id": "2128174987039359151",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1675344529099194368/1744768764",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1912324917141422082/kI7Qx4w1_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 13,
+          "following_count": 41,
+          "like_count": 10,
+          "listed_count": 0,
+          "media_count": 22,
+          "tweet_count": 70
+        },
+        "url": "",
+        "username": "channel497169",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

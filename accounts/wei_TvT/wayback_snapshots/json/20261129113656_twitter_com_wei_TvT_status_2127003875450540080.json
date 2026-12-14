@@ -1,0 +1,302 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2126816646127833088"
+      ],
+      "media_source_tweet_id": [
+        "2126816650590650676"
+      ]
+    },
+    "author_id": "1954092890327855104",
+    "conversation_id": "2127003875450540080",
+    "created_at": "2026-11-29T11:36:56.000Z",
+    "display_text_range": [
+      0,
+      63
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-29T12:36:56.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2127003875450540080"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "1720251173091860480",
+          "start": 3,
+          "username": "nyx_nyxexe"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/egqfttqrjm",
+          "end": 63,
+          "expanded_url": "https://x.com/nyx_nyxexe/status/2126816650590650676/photo/1",
+          "media_key": "3_2126816646127833088",
+          "start": 40,
+          "url": "https://t.co/egqfttqrjm"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2127003875450540080",
+    "lang": "es",
+    "media_metadata": [
+      {
+        "media_key": "3_2126816646127833088"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 3271
+    },
+    "referenced_tweets": [
+      {
+        "id": "2126816650590650676",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @nyx_nyxexe: Yo en cualquier cámara: https://t.co/egqfttqrjm"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 736,
+        "media_key": "3_2126816646127833088",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYP4eKbWUAAOTFY.jpg",
+        "width": 736
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2126816646127833088"
+          ],
+          "media_source_tweet_id": [
+            "2126816650590650676"
+          ]
+        },
+        "author_id": "1954092890327855104",
+        "conversation_id": "2127003875450540080",
+        "created_at": "2026-11-29T11:36:56.000Z",
+        "display_text_range": [
+          0,
+          63
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-29T12:36:56.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2127003875450540080"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "1720251173091860480",
+              "start": 3,
+              "username": "nyx_nyxexe"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/egqfttqrjm",
+              "end": 63,
+              "expanded_url": "https://x.com/nyx_nyxexe/status/2126816650590650676/photo/1",
+              "media_key": "3_2126816646127833088",
+              "start": 40,
+              "url": "https://t.co/egqfttqrjm"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2127003875450540080",
+        "lang": "es",
+        "media_metadata": [
+          {
+            "media_key": "3_2126816646127833088"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 3271
+        },
+        "referenced_tweets": [
+          {
+            "id": "2126816650590650676",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @nyx_nyxexe: Yo en cualquier cámara: https://t.co/egqfttqrjm"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2126816646127833088"
+          ]
+        },
+        "author_id": "1720251173091860480",
+        "conversation_id": "2126816650590650676",
+        "created_at": "2026-11-28T23:12:58.000Z",
+        "display_text_range": [
+          0,
+          23
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-29T00:12:58.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2126816650590650676"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/egqfttqrjm",
+              "end": 47,
+              "expanded_url": "https://x.com/nyx_nyxexe/status/2126816650590650676/photo/1",
+              "media_key": "3_2126816646127833088",
+              "start": 24,
+              "url": "https://t.co/egqfttqrjm"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126816650590650676",
+        "lang": "es",
+        "media_metadata": [
+          {
+            "media_key": "3_2126816646127833088"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 613,
+          "impression_count": 132667,
+          "like_count": 22139,
+          "quote_count": 31,
+          "reply_count": 23,
+          "retweet_count": 3271
+        },
+        "reply_settings": "everyone",
+        "text": "Yo en cualquier cámara: https://t.co/egqfttqrjm"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-08-09T08:10:49.000Z",
+        "description": "我只是一个普通人",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/vv57083",
+                "end": 23,
+                "expanded_url": "https://ngl.link/vv57083",
+                "start": 0,
+                "url": "https://t.co/qyrjemo6TN"
+              }
+            ]
+          }
+        },
+        "id": "1954092890327855104",
+        "is_identity_verified": false,
+        "location": "无🚪",
+        "most_recent_tweet_id": "2127003875450540080",
+        "name": "全世界最脆弱的账号",
+        "pinned_tweet_id": "2051117100333486353",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1954092890327855104/1772815476",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2126916603862552576/QHjeeDr2_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 421,
+          "following_count": 32,
+          "like_count": 1227,
+          "listed_count": 1,
+          "media_count": 61,
+          "tweet_count": 499
+        },
+        "url": "https://t.co/qyrjemo6TN",
+        "username": "wei_TvT",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-11-03T01:27:29.000Z",
+        "description": "|  DNI: cuentas porno/NSFW | ig: nyxx_nyxx.exe\nvendeme un cigarro suelto | muerte a los p2filos\n#subtwt",
+        "entities": {
+          "description": {
+            "hashtags": [
+              {
+                "end": 103,
+                "start": 96,
+                "tag": "subtwt"
+              }
+            ]
+          }
+        },
+        "id": "1720251173091860480",
+        "is_identity_verified": false,
+        "location": "el fracaso",
+        "most_recent_tweet_id": "2126948499723870618",
+        "name": "Luxty novio de Lorna 🧣",
+        "pinned_tweet_id": "2120257406546665769",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1720251173091860480/1794461227",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2120743871768416256/vvK96Hx7_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1234,
+          "following_count": 957,
+          "like_count": 27911,
+          "listed_count": 15,
+          "media_count": 361,
+          "tweet_count": 4374
+        },
+        "url": "",
+        "username": "nyx_nyxexe",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

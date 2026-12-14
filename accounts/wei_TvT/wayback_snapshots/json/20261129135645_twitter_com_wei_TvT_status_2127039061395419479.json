@@ -1,0 +1,259 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1954092890327855104",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to softwares, apps, communication equipments, hardwares",
+          "id": "1557697333571112960",
+          "name": "Technology Business"
+        }
+      }
+    ],
+    "conversation_id": "2127039061395419479",
+    "created_at": "2026-11-29T13:56:45.000Z",
+    "display_text_range": [
+      0,
+      103
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-29T14:56:45.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2127039061395419479"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "1990496622829318150",
+          "start": 3,
+          "username": "tashelhiit"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2127039061395419479",
+    "lang": "fr",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 755
+    },
+    "referenced_tweets": [
+      {
+        "id": "2126701284921070078",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @tashelhiit: j’ai plus aucune intelligence à cause de ma dépression j’ai envie de me foutre en l’air"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1954092890327855104",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to softwares, apps, communication equipments, hardwares",
+              "id": "1557697333571112960",
+              "name": "Technology Business"
+            }
+          }
+        ],
+        "conversation_id": "2127039061395419479",
+        "created_at": "2026-11-29T13:56:45.000Z",
+        "display_text_range": [
+          0,
+          103
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-29T14:56:45.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2127039061395419479"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "1990496622829318150",
+              "start": 3,
+              "username": "tashelhiit"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2127039061395419479",
+        "lang": "fr",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 755
+        },
+        "referenced_tweets": [
+          {
+            "id": "2126701284921070078",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @tashelhiit: j’ai plus aucune intelligence à cause de ma dépression j’ai envie de me foutre en l’air"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1990496622829318150",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to softwares, apps, communication equipments, hardwares",
+              "id": "1557697333571112960",
+              "name": "Technology Business"
+            }
+          }
+        ],
+        "conversation_id": "2126701284921070078",
+        "created_at": "2026-11-28T15:34:33.000Z",
+        "display_text_range": [
+          0,
+          87
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-28T16:34:33.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2126701284921070078"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2126701284921070078",
+        "lang": "fr",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 166,
+          "impression_count": 48712,
+          "like_count": 3958,
+          "quote_count": 18,
+          "reply_count": 24,
+          "retweet_count": 755
+        },
+        "reply_settings": "everyone",
+        "text": "j’ai plus aucune intelligence à cause de ma dépression j’ai envie de me foutre en l’air"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-08-09T08:10:49.000Z",
+        "description": "我只是一个普通人",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/vv57083",
+                "end": 23,
+                "expanded_url": "https://ngl.link/vv57083",
+                "start": 0,
+                "url": "https://t.co/qyrjemo6TN"
+              }
+            ]
+          }
+        },
+        "id": "1954092890327855104",
+        "is_identity_verified": false,
+        "location": "无🚪",
+        "most_recent_tweet_id": "2127039061395419479",
+        "name": "全世界最脆弱的账号",
+        "pinned_tweet_id": "2051117100333486353",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1954092890327855104/1772815476",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2126916603862552576/QHjeeDr2_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 421,
+          "following_count": 32,
+          "like_count": 1239,
+          "listed_count": 1,
+          "media_count": 61,
+          "tweet_count": 502
+        },
+        "url": "https://t.co/qyrjemo6TN",
+        "username": "wei_TvT",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-11-17T19:06:00.000Z",
+        "description": "pas tout le monde a bon coeur, que Allah te protège de tout mal",
+        "id": "1990496622829318150",
+        "is_identity_verified": false,
+        "location": "ورزازات، قلعة مݣونة🇲🇦",
+        "most_recent_tweet_id": "2127038143400423687",
+        "name": "ⵣ",
+        "pinned_tweet_id": "2009936299525058986",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1990496622829318150/1794992918",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2122980721509748736/bYdoDYh8_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2675,
+          "following_count": 1801,
+          "like_count": 10767,
+          "listed_count": 2,
+          "media_count": 93,
+          "tweet_count": 5966
+        },
+        "url": "",
+        "username": "tashelhiit",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

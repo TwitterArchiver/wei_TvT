@@ -1,0 +1,216 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1954092890327855104",
+    "conversation_id": "2127042849300701612",
+    "created_at": "2026-11-29T14:11:48.000Z",
+    "display_text_range": [
+      0,
+      46
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-29T15:11:48.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2127042849300701612"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 19,
+          "id": "1600083752558170112",
+          "start": 3,
+          "username": "xwh2022Euphoria"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2127042849300701612",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 5
+    },
+    "referenced_tweets": [
+      {
+        "id": "2126863471434506650",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @xwh2022Euphoria: 无聊到来推特当朋友圈发了...可能我真的没什么朋友"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1954092890327855104",
+        "conversation_id": "2127042849300701612",
+        "created_at": "2026-11-29T14:11:48.000Z",
+        "display_text_range": [
+          0,
+          46
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-29T15:11:48.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2127042849300701612"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 19,
+              "id": "1600083752558170112",
+              "start": 3,
+              "username": "xwh2022Euphoria"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2127042849300701612",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 5
+        },
+        "referenced_tweets": [
+          {
+            "id": "2126863471434506650",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @xwh2022Euphoria: 无聊到来推特当朋友圈发了...可能我真的没什么朋友"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1600083752558170112",
+        "conversation_id": "2126863471434506650",
+        "created_at": "2026-11-29T02:19:01.000Z",
+        "display_text_range": [
+          0,
+          25
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-29T03:19:01.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2126863471434506650"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2126863471434506650",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 5780,
+          "like_count": 131,
+          "quote_count": 0,
+          "reply_count": 26,
+          "retweet_count": 5
+        },
+        "reply_settings": "everyone",
+        "text": "无聊到来推特当朋友圈发了...可能我真的没什么朋友"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-08-09T08:10:49.000Z",
+        "description": "我只是一个普通人",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/vv57083",
+                "end": 23,
+                "expanded_url": "https://ngl.link/vv57083",
+                "start": 0,
+                "url": "https://t.co/qyrjemo6TN"
+              }
+            ]
+          }
+        },
+        "id": "1954092890327855104",
+        "is_identity_verified": false,
+        "location": "无🚪",
+        "most_recent_tweet_id": "2127042849300701612",
+        "name": "全世界最脆弱的账号",
+        "pinned_tweet_id": "2051117100333486353",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1954092890327855104/1772815476",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2126916603862552576/QHjeeDr2_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 421,
+          "following_count": 32,
+          "like_count": 1242,
+          "listed_count": 1,
+          "media_count": 61,
+          "tweet_count": 505
+        },
+        "url": "https://t.co/qyrjemo6TN",
+        "username": "wei_TvT",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-12-06T11:04:41.000Z",
+        "description": "没饿死之前暂时不打算擦边，也没有🚪，因为不会加任何联系方式的",
+        "id": "1600083752558170112",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2127037525676179509",
+        "name": "寝茴",
+        "pinned_tweet_id": "2126863471434506650",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1600083752558170112/1744121019",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2126859179797471233/xfUOJEyY_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 83,
+          "following_count": 374,
+          "like_count": 68,
+          "listed_count": 0,
+          "media_count": 2,
+          "tweet_count": 18
+        },
+        "url": "",
+        "username": "xwh2022Euphoria",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

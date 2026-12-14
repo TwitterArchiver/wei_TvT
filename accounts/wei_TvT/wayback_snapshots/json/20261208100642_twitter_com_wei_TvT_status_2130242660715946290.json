@@ -1,0 +1,230 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1954092890327855104",
+    "conversation_id": "2130242660715946290",
+    "created_at": "2026-12-08T10:06:42.000Z",
+    "display_text_range": [
+      0,
+      123
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-08T11:06:42.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2130242660715946290"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 17,
+          "id": "1613596756448772096",
+          "start": 3,
+          "username": "Tsukiyasakura"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2130242660715946290",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 1
+    },
+    "referenced_tweets": [
+      {
+        "id": "2129923127291543565",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @Tsukiyasakura: 为什么你们发赞赏码有人打钱，发提问箱有人提问，发自拍有人夸美，发文案有人复制，发图片有人保存，发废话条有人看，开语音聊天有人进，互开可以畅聊，热机天天被互动，而我呢只是辈子糊逼啊，我又做错了什么呢 啊啊啊啊啊"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1954092890327855104",
+        "conversation_id": "2130242660715946290",
+        "created_at": "2026-12-08T10:06:42.000Z",
+        "display_text_range": [
+          0,
+          123
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-08T11:06:42.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2130242660715946290"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 17,
+              "id": "1613596756448772096",
+              "start": 3,
+              "username": "Tsukiyasakura"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2130242660715946290",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 1
+        },
+        "referenced_tweets": [
+          {
+            "id": "2129923127291543565",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @Tsukiyasakura: 为什么你们发赞赏码有人打钱，发提问箱有人提问，发自拍有人夸美，发文案有人复制，发图片有人保存，发废话条有人看，开语音聊天有人进，互开可以畅聊，热机天天被互动，而我呢只是辈子糊逼啊，我又做错了什么呢 啊啊啊啊啊"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1613596756448772096",
+        "conversation_id": "2129923127291543565",
+        "created_at": "2026-12-07T12:57:00.000Z",
+        "display_text_range": [
+          0,
+          104
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-07T13:57:00.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2129923127291543565"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2129923127291543565",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 529,
+          "like_count": 9,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 1
+        },
+        "reply_settings": "everyone",
+        "text": "为什么你们发赞赏码有人打钱，发提问箱有人提问，发自拍有人夸美，发文案有人复制，发图片有人保存，发废话条有人看，开语音聊天有人进，互开可以畅聊，热机天天被互动，而我呢只是辈子糊逼啊，我又做错了什么呢 啊啊啊啊啊"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-08-09T08:10:49.000Z",
+        "description": "我只是一个普通人",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/vv57083",
+                "end": 23,
+                "expanded_url": "https://ngl.link/vv57083",
+                "start": 0,
+                "url": "https://t.co/qyrjemo6TN"
+              }
+            ]
+          }
+        },
+        "id": "1954092890327855104",
+        "is_identity_verified": false,
+        "location": "无🚪互fo私",
+        "most_recent_tweet_id": "2130242660715946290",
+        "name": "全世界最脆弱的账号",
+        "pinned_tweet_id": "2051117100333486353",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1954092890327855104/1772815476",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2128145569482985472/JUSmyRHC_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 418,
+          "following_count": 34,
+          "like_count": 1548,
+          "listed_count": 1,
+          "media_count": 74,
+          "tweet_count": 607
+        },
+        "url": "https://t.co/qyrjemo6TN",
+        "username": "wei_TvT",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-01-12T18:00:42.000Z",
+        "description": "早你一秒合上双眼，先你一分看见黎明\n此账号暂由镜音接管 性别为🐱/包含💊💉🔪🩸和大量碎碎念\n独自生活正在努力养活自己请务必支持这个小女孩🥹\n🚪52/88/188/520 先给钱再提问好吗\n可以找我咨询药物滥用问题\n匿名提问https://t.co/N5QEXZvHpj",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "ngl.link/tsukiyasakura",
+                "end": 134,
+                "expanded_url": "https://ngl.link/tsukiyasakura",
+                "start": 111,
+                "url": "https://t.co/N5QEXZvHpj"
+              }
+            ]
+          }
+        },
+        "id": "1613596756448772096",
+        "is_identity_verified": false,
+        "location": "Tannhäuser Gate",
+        "most_recent_tweet_id": "2130066891993645408",
+        "name": "月夜樱",
+        "pinned_tweet_id": "2129181490529402946",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1613596756448772096/1793357260",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1960668794575314947/H0hQHSZ8_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 504,
+          "following_count": 631,
+          "like_count": 10614,
+          "listed_count": 3,
+          "media_count": 83,
+          "tweet_count": 1913
+        },
+        "url": "",
+        "username": "Tsukiyasakura",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

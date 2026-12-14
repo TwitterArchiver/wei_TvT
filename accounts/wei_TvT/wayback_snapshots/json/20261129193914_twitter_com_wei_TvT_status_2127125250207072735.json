@@ -1,0 +1,226 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1954092890327855104",
+    "conversation_id": "2127125250207072735",
+    "created_at": "2026-11-29T19:39:14.000Z",
+    "display_text_range": [
+      0,
+      64
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-29T20:39:14.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2127125250207072735"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "2124835678781640704",
+          "start": 3,
+          "username": "Torruaown"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2127125250207072735",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 23
+    },
+    "referenced_tweets": [
+      {
+        "id": "2127046908145496533",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @Torruaown: 推特上所有关系最美好的状态就是停留在推特上，一旦私联到墙内就变味了，几乎每个私联完之后我都在后悔。"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1954092890327855104",
+        "conversation_id": "2127125250207072735",
+        "created_at": "2026-11-29T19:39:14.000Z",
+        "display_text_range": [
+          0,
+          64
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-29T20:39:14.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2127125250207072735"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "2124835678781640704",
+              "start": 3,
+              "username": "Torruaown"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2127125250207072735",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 23
+        },
+        "referenced_tweets": [
+          {
+            "id": "2127046908145496533",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @Torruaown: 推特上所有关系最美好的状态就是停留在推特上，一旦私联到墙内就变味了，几乎每个私联完之后我都在后悔。"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2124835678781640704",
+        "conversation_id": "2127046908145496533",
+        "created_at": "2026-11-29T14:27:56.000Z",
+        "display_text_range": [
+          0,
+          49
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-29T15:27:56.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2127046908145496533"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2127046908145496533",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 16,
+          "impression_count": 25045,
+          "like_count": 608,
+          "quote_count": 5,
+          "reply_count": 42,
+          "retweet_count": 23
+        },
+        "reply_settings": "everyone",
+        "text": "推特上所有关系最美好的状态就是停留在推特上，一旦私联到墙内就变味了，几乎每个私联完之后我都在后悔。"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-08-09T08:10:49.000Z",
+        "description": "我只是一个普通人",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/vv57083",
+                "end": 23,
+                "expanded_url": "https://ngl.link/vv57083",
+                "start": 0,
+                "url": "https://t.co/qyrjemo6TN"
+              }
+            ]
+          }
+        },
+        "id": "1954092890327855104",
+        "is_identity_verified": false,
+        "location": "无🚪",
+        "most_recent_tweet_id": "2127125250207072735",
+        "name": "全世界最脆弱的账号",
+        "pinned_tweet_id": "2051117100333486353",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1954092890327855104/1772815476",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2126916603862552576/QHjeeDr2_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 421,
+          "following_count": 32,
+          "like_count": 1248,
+          "listed_count": 1,
+          "media_count": 61,
+          "tweet_count": 510
+        },
+        "url": "https://t.co/qyrjemo6TN",
+        "username": "wei_TvT",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-11-23T12:03:57.000Z",
+        "description": "08 switch｜160 38｜另一个我@Torrua_road\n谢谢喜欢ovo可以私信找我聊天贴贴但可能会被吞",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 33,
+                "start": 21,
+                "username": "Torrua_road"
+              }
+            ]
+          }
+        },
+        "id": "2124835678781640704",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2127091162750325139",
+        "name": "torrua",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2124839452489199616/ze32_ro7_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 99,
+          "following_count": 1,
+          "like_count": 113,
+          "listed_count": 0,
+          "media_count": 2,
+          "tweet_count": 37
+        },
+        "url": "",
+        "username": "Torruaown",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}
